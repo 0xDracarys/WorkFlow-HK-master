@@ -19,7 +19,7 @@ const isProtectedRoute = createRouteMatcher([
   '/settings(.*)',
 ])
 
-export default clerkMiddleware((auth, req) => {
+const withClerk = clerkMiddleware((auth, req) => {
   // Allow all routes in development to avoid authentication issues
   if (process.env.NODE_ENV === 'development') {
     return
@@ -30,6 +30,8 @@ export default clerkMiddleware((auth, req) => {
     auth().protect()
   }
 })
+// No Clerk keys (local/demo): pass through so the public site still renders.
+export default process.env.NEXT_PUBLIC_CLERK_PUBLISHABLE_KEY ? withClerk : () => undefined
 
 export const config = {
   matcher: [

@@ -1,5 +1,8 @@
 # 🚀 WorkflowHub - Workflow Automation Platform
 
+![WorkFlow-HK-master screenshot](docs/screenshot.png)
+
+
 [![Docker](https://img.shields.io/badge/Docker-Ready-blue?logo=docker)](https://www.docker.com/)
 [![Next.js](https://img.shields.io/badge/Next.js-15.2.4-black?logo=next.js)](https://nextjs.org/)
 [![MongoDB](https://img.shields.io/badge/MongoDB-Ready-green?logo=mongodb)](https://www.mongodb.com/)
