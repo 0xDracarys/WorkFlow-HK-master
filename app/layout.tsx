@@ -16,8 +16,8 @@ export default function RootLayout({
 }: Readonly<{
   children: React.ReactNode
 }>) {
-  return (
-    <ClerkProvider>
+  const clerkKey = process.env.NEXT_PUBLIC_CLERK_PUBLISHABLE_KEY
+  const shell = (
       <html lang="en">
         <head>
           <style>{`
@@ -33,6 +33,7 @@ html {
           <Toaster richColors />
         </body>
       </html>
-    </ClerkProvider>
   )
+  // Render the public site without Clerk keys (local/demo); auth wraps in when configured.
+  return clerkKey ? <ClerkProvider>{shell}</ClerkProvider> : shell
 }
