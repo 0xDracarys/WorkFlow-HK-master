@@ -4,7 +4,7 @@ import Link from "next/link"
 
 export function HeroSection() {
   return (
-    <section className="pt-24 pb-16 px-4 sm:px-6 lg:px-8">
+    <section className="pt-20 pb-16 px-4 sm:px-6 lg:px-8">
       <div className="max-w-7xl mx-auto">
         <div className="grid lg:grid-cols-2 gap-12 items-center">
           <div className="space-y-8">
@@ -32,7 +32,7 @@ export function HeroSection() {
               <Link href="/auth">
                 <Button
                   size="lg"
-                  className="bg-gradient-to-r from-violet-600 to-violet-700 hover:from-violet-700 hover:to-violet-800 text-white shadow-xl hover:shadow-2xl transition-all duration-300 group px-8 py-4"
+                  className="bg-gradient-to-r from-violet-600 to-violet-700 hover:from-violet-700 hover:to-violet-800 text-white shadow-xl hover:shadow-2xl transition-all duration-300 group px-8 py-4 focus-visible:ring-4 focus-visible:ring-violet-300"
                 >
                   Build Your Workflow
                   <ArrowRight className="w-5 h-5 ml-2 group-hover:translate-x-1 transition-transform" />
@@ -53,16 +53,16 @@ export function HeroSection() {
 
             <div className="grid grid-cols-3 gap-8 pt-8 border-t border-navy-100">
               <div className="text-center">
-                <div className="text-2xl font-bold text-navy-900">10,000+</div>
-                <div className="text-sm text-navy-600">Professionals Served</div>
+                <div className="text-lg font-bold text-navy-900">Visual builder</div>
+                <div className="text-sm text-navy-600">Drag-and-drop workflows</div>
               </div>
               <div className="text-center">
-                <div className="text-2xl font-bold text-navy-900">99.5%</div>
-                <div className="text-sm text-navy-600">Uptime Guarantee</div>
+                <div className="text-lg font-bold text-navy-900">Client pipeline</div>
+                <div className="text-sm text-navy-600">Intake to completion</div>
               </div>
               <div className="text-center">
-                <div className="text-2xl font-bold text-navy-900">24/7</div>
-                <div className="text-sm text-navy-600">Support Available</div>
+                <div className="text-lg font-bold text-navy-900">Google Workspace</div>
+                <div className="text-sm text-navy-600">Drive, Gmail, Calendar</div>
               </div>
             </div>
           </div>
@@ -89,20 +89,20 @@ export function HeroSection() {
                 <div className="space-y-4">
                   <div className="flex items-center justify-between text-sm">
                     <span className="text-navy-600">Active Workflows</span>
-                    <span className="font-semibold text-navy-900">8 Running</span>
+                    <span className="font-semibold text-emerald-600">Live preview</span>
                   </div>
 
                   <div className="space-y-2">
                     {[
-                      { name: "Client Onboarding", clients: 12, color: "bg-violet-500" },
-                      { name: "Service Delivery", clients: 8, color: "bg-emerald-500" },
-                      { name: "Follow-up Process", clients: 6, color: "bg-navy-500" },
+                      { name: "Client Onboarding", clients: "Intake form → welcome sequence", color: "bg-violet-500" },
+                      { name: "Service Delivery", clients: "Tasks, files and check-ins", color: "bg-emerald-500" },
+                      { name: "Follow-up Process", clients: "Reminders that send themselves", color: "bg-navy-500" },
                     ].map((workflow, index) => (
                       <div key={index} className="flex items-center space-x-3 p-3 bg-navy-50 rounded-lg">
                         <div className={`w-3 h-3 rounded-full ${workflow.color}`} />
                         <div className="flex-1">
                           <div className="text-sm font-medium text-navy-900">{workflow.name}</div>
-                          <div className="text-xs text-navy-500">{workflow.clients} active clients</div>
+                          <div className="text-xs text-navy-500">{workflow.clients}</div>
                         </div>
                         <TrendingUp className="w-4 h-4 text-emerald-500" />
                       </div>
@@ -112,12 +112,12 @@ export function HeroSection() {
 
                 <div className="grid grid-cols-2 gap-4 pt-4 border-t border-navy-100">
                   <div className="text-center">
-                    <div className="text-2xl font-bold text-navy-900">$47K</div>
-                    <div className="text-sm text-navy-500">This Month</div>
+                    <div className="text-lg font-bold text-navy-900">Automated</div>
+                    <div className="text-sm text-navy-500">Follow-ups & reminders</div>
                   </div>
                   <div className="text-center">
-                    <div className="text-2xl font-bold text-navy-900">4.9★</div>
-                    <div className="text-sm text-navy-500">Avg Rating</div>
+                    <div className="text-lg font-bold text-navy-900">Tracked</div>
+                    <div className="text-sm text-navy-500">Every client, one pipeline</div>
                   </div>
                 </div>
               </div>
